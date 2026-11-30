@@ -1,8 +1,8 @@
 class Libwacom < Formula
   desc "Library to identify wacom tablets and their model-specific features"
   homepage "https://github.com/linuxwacom/libwacom"
-  url "https://github.com/linuxwacom/libwacom/releases/download/libwacom-2.20.0/libwacom-2.20.0.tar.xz"
-  sha256 "370b45b5e05a91960df0aeb9c9481ae05846aab92ab2d4ec66945a0da4216888"
+  url "https://github.com/linuxwacom/libwacom/releases/download/libwacom-2.20.1/libwacom-2.20.1.tar.xz"
+  sha256 "1749b71f2df795ed4823ff42bb1c46bc98a67d82db6450030736e5a404d75c47"
   license "MIT"
 
   livecheck do
