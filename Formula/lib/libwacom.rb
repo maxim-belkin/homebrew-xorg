@@ -13,7 +13,8 @@ class Libwacom < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/maxim-belkin/xorg"
-    sha256 x86_64_linux: "43ac25f0d2d181e6db7a32ef2321d32bf8a4c609861ef1aa6464bd098bd62e80"
+    manifest_sha256 "369e85eff98c5b44065422ebc629d749fa6227dd65fdf8fc9ab704162444db7a"
+    sha256 x86_64_linux: "d68173346fd0769670e2fd04f8ff32965552e740ed4e7f8a4c00d69335cf3780"
   end
 
   depends_on "meson" => :build
