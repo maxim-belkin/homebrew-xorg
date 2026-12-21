@@ -1,8 +1,8 @@
 class IntelGmmlib < Formula
   desc "Intel Graphics Memory Management Library"
   homepage "https://github.com/intel/gmmlib"
-  url "https://github.com/intel/gmmlib/archive/refs/tags/intel-gmmlib-22.10.2.tar.gz"
-  sha256 "94d0038ef92bb65b86d08f004197c56f8d81f82f9ac7a25c202a88afd653a30b"
+  url "https://github.com/intel/gmmlib/archive/refs/tags/intel-gmmlib-22.11.0.tar.gz"
+  sha256 "9b06d4c6c9b34d634da4cb6a049c783e5e523055373a40b04a967ed9a4cc7957"
   license "Apache-2.0"
 
   bottle do
