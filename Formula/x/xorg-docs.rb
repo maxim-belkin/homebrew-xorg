@@ -1,8 +1,8 @@
 class XorgDocs < Formula
   desc "X.Org ocumentation that is not part of other Xorg packages"
   homepage "https://www.x.org/" ### http://www.linuxfromscratch.org/blfs/view/svn/x/x7lib.html
-  url "https://www.x.org/archive/individual/doc/xorg-docs-1.7.3.tar.xz"
-  sha256 "28a2f2eeb5d9ff58b85961ff3ed7baaaf1ffa132e2a81f8b2bb97cb499bcddef"
+  url "https://www.x.org/archive/individual/doc/xorg-docs-1.7.4.tar.xz"
+  sha256 "c1eac4c3e26b0a784af2d9fe2fe52b4f8393f50002f6d190bc4c326c7e897e81"
   license "MIT"
 
   bottle do
